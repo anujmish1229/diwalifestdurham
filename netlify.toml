@@ -5,6 +5,161 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Every other festival domain (and the old netlify.app address) sends visitors
+# to the real site with a permanent redirect, keeping the path they asked for.
+# Each domain must also be added to this Netlify site as a domain alias.
+
+[[redirects]]
+  from = "http://diwalidurham.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://diwalidurham.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.diwalidurham.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.diwalidurham.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://diwalidurham.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://diwalidurham.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.diwalidurham.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.diwalidurham.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://durhamdiwali.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://durhamdiwali.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.durhamdiwali.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.durhamdiwali.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://durhamdiwali.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://durhamdiwali.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.durhamdiwali.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.durhamdiwali.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://durhamdiwalifestival.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://durhamdiwalifestival.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.durhamdiwalifestival.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.durhamdiwalifestival.ca/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://durhamdiwalifestival.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://durhamdiwalifestival.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "http://www.durhamdiwalifestival.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.durhamdiwalifestival.com/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://diwalifestdurham.netlify.app/*"
+  to = "https://diwalifestivaldurham.ca/:splat"
+  status = 301
+  force = true
+
+# SPA fallback: must stay after the domain redirects.
 [[redirects]]
   from = "/*"
   to = "/index.html"

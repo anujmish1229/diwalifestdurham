@@ -2,7 +2,7 @@
 
 Website for the **Durham Diwali Festival**, the first Diwali (Festival of Lights) celebration in Ajax, Ontario. It's presented by the Durham Diwali Festival Organizing Committee in partnership with the Durham District School Board. The site promotes the event, recruits sponsors and vendors, and collects sign-ups for event updates.
 
-**Live site:** https://diwalifestdurham.netlify.app
+**Live site:** https://diwalifestivaldurham.ca
 
 ![Durham Diwali Festival home page](docs/screenshots/home.jpg)
 
