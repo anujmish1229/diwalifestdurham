@@ -3,11 +3,12 @@ import { X } from "lucide-react";
 import { team, type TeamMember } from "../../data/team";
 
 function initials(name: string) {
-  return name
-    .split(" ")
+  // Ignore parenthesized nicknames, e.g. "Chanchal (Sisi) Chakrabarti" -> "CC"
+  const parts = name.replace(/\([^)]*\)/g, " ").split(/\s+/).filter(Boolean);
+  const picked = parts.length > 1 ? [parts[0], parts[parts.length - 1]] : parts;
+  return picked
     .map((p) => p[0])
     .join("")
-    .slice(0, 2)
     .toUpperCase();
 }
 
@@ -75,7 +76,7 @@ function BioDialog({ member, palette, onClose }: { member: TeamMember; palette: 
       <div
         role="dialog"
         aria-modal="true"
-        aria-label={`${member.name}, ${member.role}`}
+        aria-label={member.role ? `${member.name}, ${member.role}` : member.name}
         onClick={(e) => e.stopPropagation()}
         className="relative grid max-h-[90vh] w-full max-w-3xl overflow-hidden rounded-3xl bg-cream text-ink sm:grid-cols-[14rem_1fr]"
       >
@@ -86,7 +87,7 @@ function BioDialog({ member, palette, onClose }: { member: TeamMember; palette: 
           <div className="flex items-start justify-between gap-4">
             <div>
               <h3 className="font-display text-3xl font-extrabold leading-none tracking-tight text-night">{member.name}</h3>
-              <p className="mt-2 text-sm font-bold text-rani-dark">{member.role}</p>
+              {member.role && <p className="mt-2 text-sm font-bold text-rani-dark">{member.role}</p>}
             </div>
             <button
               type="button"
@@ -134,7 +135,7 @@ export default function Team() {
             const text = (
               <>
                 <span className="mt-3 block font-display text-lg font-bold leading-tight tracking-tight">{member.name}</span>
-                <span className="mt-0.5 block text-sm text-saffron-700">{member.role}</span>
+                {member.role && <span className="mt-0.5 block text-sm text-saffron-700">{member.role}</span>}
               </>
             );
             return (
