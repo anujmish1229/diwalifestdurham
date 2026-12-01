@@ -9,9 +9,9 @@ export default function VendorPackages() {
       <PageHero
         title="Get a booth"
         description="Sell food, crafts or culture to a festival crowd in North Ajax."
-        image="/media/dancer.jpg"
-        imageAlt="A dancer performing on the main stage at the 2026 festival"
-        imagePosition="center 22%"
+        image="/hero-event.jpg"
+        imageAlt="Dignitaries on the festival stage at the 2026 festival, including Cecil Ramnauth"
+        imagePosition="40% 35%"
       />
 
       {/* Letter */}

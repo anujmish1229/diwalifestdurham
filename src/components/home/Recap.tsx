@@ -1,7 +1,7 @@
 import { DRONE_VIDEO, HCCD_EVENT_PAGE, recognition } from "../../data/festival";
 
 const photos = [
-  { src: "/media/dancer.jpg", alt: "A dancer in a pink and gold sari performing on stage", caption: "A dance performance on the main stage", pos: "object-top" },
+  { src: "/hero-event.jpg", alt: "Dignitaries on the festival stage, including Cecil Ramnauth in a blue sherwani, beside a Durham police officer", caption: "Dignitaries on stage, including Cecil Ramnauth", pos: "object-[26%_center]" },
   { src: "/media/drone-om.jpg", alt: "An Om and a diya drawn in the sky by drones", caption: "The drone show", pos: "object-center" },
   { src: "/media/stage-volunteers.jpg", alt: "A group on the festival stage at night, clapping along", caption: "On the main stage after dark", pos: "object-center" },
 ];
